@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .conteiner {
+            background-color: antiquewhite;
+            display: flex;
+            flex-flow: row nowrap;
+            padding: 10px;
+        }
+        .a {
+            justify-content: space-around;
+        }
+        .b {
+            justify-content: space-between;
+        }
+        .c {
+            justify-content: space-evenly;
+        }
+        .d {
+            height: 100px;
+            align-items: flex-start;
+        }
+        .e {
+            height: 100px;
+            align-items: center;
+        }
+        .f {
+            height: 100px;
+            align-items: flex-end;
+        }
+        .item {
+            background-color: aquamarine;
+            border: 1px solid black;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste 4 Flexbox</h1>
+    <h2>space-around</h2>
+    <div class="conteiner a">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+    <h2>space-between</h2>
+    <div class="conteiner b">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+    <h2>space-evenly</h2>
+    <div class="conteiner c">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+    <h2>flex-start</h2>
+    <div class="conteiner c d">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+    <h2>center</h2>
+    <div class="conteiner c e">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+    <h2>flex-end</h2>
+    <div class="conteiner c f">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+</body>
+</html>
