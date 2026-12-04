@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .conteiner {
+            background-color: antiquewhite;
+            display: flex;
+            flex-flow: row wrap;
+            height: 700px;
+        }
+        .a {
+            align-content: flex-start;
+        }
+        .b {
+            align-content: flex-end;
+        }
+        .c {
+            align-content: center;
+        }
+        .d {
+            align-content: space-around;
+        }
+        .e {
+            align-content: space-between;
+        }
+        .f {
+            align-content: space-evenly;
+        }
+        .item {
+            background-color: aquamarine;
+            border: 1px solid black;
+            text-align: center;
+            padding: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste 6 Flexbox</h1>
+    <h2>align-content: flex-start</h2>
+    <div class="conteiner a">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+    </div>
+    <h2>align-content: flex-end</h2>
+    <div class="conteiner b">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+    </div>
+    <h2>align-content: center</h2>
+    <div class="conteiner c">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+    </div>
+    <h2>align-content: space-around</h2>
+    <div class="conteiner d">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+    </div>
+    <h2>align-content: space-between</h2>
+    <div class="conteiner e">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+    </div>
+    <h2>align-content: space-evenly</h2>
+    <div class="conteiner f">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+    </div>
+</body>
+</html>
