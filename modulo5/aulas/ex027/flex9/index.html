@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .conteiner {
+            background-color: antiquewhite;
+            display: flex;
+            flex-flow: row nowrap;
+        }
+        .item {
+            background-color: aquamarine;
+            border: 1px solid black;
+            text-align: center;
+            flex-basis: 150px;
+        }
+        .a {
+            flex-grow: 0;
+            flex-shrink: 1;
+        }
+        .b {
+            flex-grow: 2;
+            flex-shrink: 0;
+        }
+        .c {
+            flex-grow: 1;
+            flex-shrink: 2;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste 9 Flexbox</h1>
+    <div class="conteiner">
+        <div class="item a">A</div>
+        <div class="item b">B</div>
+        <div class="item c">C</div>
+    </div>
+</body>
+</html>
